@@ -1,21 +1,17 @@
-import Header from './components/Header/Header.jsx'
-import Section from "./components/Section/Section.jsx";
-import ProgressBar from "./components/Progress/ProgressBar.jsx";
-import './App.css'
+import PageLayout from './components/PageLayout/PageLayout.jsx'
+import Sidebar from './components/Sidebar/Sidebar.jsx'
+import MainContent from './components/MainContent/MainContent.jsx'
+import { useActiveSection } from './hooks/useActiveSection.js'
+import { sections } from './data/siteSections.js'
 
 function App() {
+  const activeSection = useActiveSection(sections)
 
   return (
-    <>
-      <Header />
-      <div className="sections-container">
-        <Section sectionId="home"/>
-        <Section sectionId="about"/>
-        <Section sectionId="projects"/>
-        <Section sectionId="skills"/>
-        <Section sectionId="contact"/>
-      </div>
-    </>
+    <PageLayout
+      sidebar={<Sidebar sections={sections} activeSection={activeSection} />}
+      content={<MainContent sections={sections} />}
+    />
   )
 }
 

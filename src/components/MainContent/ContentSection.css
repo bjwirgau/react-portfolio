@@ -1,0 +1,47 @@
+.content-section {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  text-align: left;
+  color: #94a3b8;
+  background: #141b27;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.content-section__inner {
+  max-width: 42rem;
+}
+
+.content-section--home {
+  background: color-mix(in srgb, var(--bg) 82%, var(--section-color__home) 18%);
+}
+
+.content-section--about {
+  background: color-mix(in srgb, var(--bg) 82%, var(--section-color__about) 18%);
+}
+
+.content-section--projects {
+  background: color-mix(in srgb, var(--bg) 82%, var(--section-color__projects) 18%);
+}
+
+.content-section--skills {
+  background: color-mix(in srgb, var(--bg) 82%, var(--section-color__skills) 18%);
+}
+
+.content-section--contact {
+  background: color-mix(in srgb, var(--bg) 82%, var(--section-color__contact) 18%);
+}
+
+.content-section h2,
+.content-section p {
+  color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .content-section {
+    padding: 1.25rem;
+  }
+}
