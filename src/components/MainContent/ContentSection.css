@@ -113,8 +113,6 @@
   position: relative;
   z-index: 1;
   align-self: center;
-  max-width: 46rem;
-  padding-block: clamp(4rem, 10vh, 8rem);
 }
 
 .content-section__eyebrow {
@@ -140,11 +138,12 @@
   color: color-mix(in srgb, var(--section-color) 72%, var(--text-h) 28%);
 }
 
-.content-section .content-section__description {
-  max-width: 34rem;
+.content-section .content-section__content {
+  display: grid;
+  gap: 1.5rem;
   margin-top: 1.5rem;
   color: color-mix(in srgb, var(--text) 72%, transparent);
-  font-size: clamp(0.95rem, 1.4vw, 1.1rem);
+  font-size: 0.95rem;
   line-height: 1.6;
 }
 
