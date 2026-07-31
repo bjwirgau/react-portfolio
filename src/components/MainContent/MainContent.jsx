@@ -6,6 +6,13 @@ import Experience from '../Experience/Experience.jsx'
 import Project from '../Project/Project.jsx'
 import SkillGroup from '../Skills/SkillGroup.jsx'
 
+const portfolioGithubUrl =
+  import.meta.env.VITE_PORTFOLIO_GITHUB_URL?.trim() ||
+  'https://github.com/bjwirgau/react-portfolio'
+const restaurantGithubUrl =
+  import.meta.env.VITE_RESTAURANT_GITHUB_URL?.trim() ||
+  'https://github.com/bjwirgau/crazycrab'
+
 function MainContent({ sections }) {
   const getSectionProps = (id) => {
     const index = sections.findIndex((section) => section.id === id)
@@ -266,7 +273,7 @@ function MainContent({ sections }) {
           ]}
           startDate="July 2026"
           endDate="Present"
-          featured
+          githubUrl={portfolioGithubUrl}
         >
           <ul>
             <li>
@@ -313,6 +320,7 @@ function MainContent({ sections }) {
           technologies={['Angular', 'Ionic', 'Firebase', 'Capacitor']}
           startDate="June 2020"
           endDate="August 2020"
+          githubUrl={restaurantGithubUrl}
         >
           <ul>
             <li>

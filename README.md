@@ -24,6 +24,17 @@ For deployed builds, configure `VITE_CONTACT_EMAIL` in the hosting provider's
 build environment. The first submission to a new recipient triggers a FormSubmit
 activation email that must be confirmed before messages are delivered.
 
+## Project links
+
+GitHub links for project cards can be configured through environment variables:
+
+```sh
+VITE_PORTFOLIO_GITHUB_URL=https://github.com/bjwirgau/react-portfolio
+VITE_RESTAURANT_GITHUB_URL=https://github.com/your-account/your-repository
+```
+
+Projects without a configured GitHub URL do not display the link.
+
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

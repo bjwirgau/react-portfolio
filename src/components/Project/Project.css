@@ -132,6 +132,49 @@
   color: var(--project-color);
 }
 
+.project__github-link {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid
+    color-mix(in srgb, var(--project-color) 46%, var(--border) 54%);
+  border-radius: 50%;
+  color: color-mix(in srgb, var(--project-color) 66%, var(--text-h) 34%);
+  background: color-mix(in srgb, var(--project-color) 8%, transparent);
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    color 160ms ease,
+    translate 160ms ease;
+}
+
+.project__github-link:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--project-color) 72%,
+    var(--text-h) 28%
+  );
+  color: var(--text-h);
+  background: color-mix(in srgb, var(--project-color) 16%, transparent);
+  translate: 0 -0.1rem;
+}
+
+.project__github-link:focus-visible {
+  outline: 0.2rem solid
+    color-mix(in srgb, var(--project-color) 42%, transparent);
+  outline-offset: 0.2rem;
+}
+
+.project__github-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: 0 0 auto;
+}
+
 @media (max-width: 640px) {
   .project__header {
     display: grid;
