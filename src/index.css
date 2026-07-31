@@ -1,29 +1,33 @@
 :root {
-  --text: #b7cdea;
-  --text-h: #08060d;
-  --bg: #ffffff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #283662;
-  --accent-bg: rgb(255 255 255);
-  --accent-border: rgb(0 0 0 / 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
+  --text: #cbd5e1;
+  --text-h: #f8fafc;
+  --bg: #0b0f14;
+  --border: #273244;
+  --code-bg: #111827;
+  --accent: #8b5cf6;
+  --link: #6c6c6c;
+  --link-active: #bec9ff;
+  --accent-bg: rgba(139, 92, 246, 0.2);
+  --accent-border: rgb(139 92 246 / 0.55);
+  --social-bg: rgba(17, 24, 39, 0.72);
+  --link-color: #cbd5e1;
   --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+    rgba(0, 0, 0, 0.5) 0 10px 15px -3px, rgba(0, 0, 0, 0.35) 0 4px 6px -2px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  --section-color__home: #c3d9ec;
-  --section-color__about: #cdcdf8;
-  --section-color__projects: #e1f6e1;
-  --section-color__skills: #fcfbdc;
-  --section-color__contact: #ffd6ff;
+  --section-color__home: #1d4ed8;
+  --section-color__about: #6d28d9;
+  --section-color__projects: #0f766e;
+  --section-color__skills: #92400e;
+  --section-color__contact: #be185d;
+  --page-padding: clamp(0.75rem, 2vw, 2rem);
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme: light dark;
+  color-scheme: dark;
   color: var(--text);
   background: var(--bg);
   font-synthesis: none;
@@ -38,17 +42,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
+    --text: #cbd5e1;
+    --text-h: #f8fafc;
+    --bg: #0b0f14;
+    --border: #273244;
+    --code-bg: #111827;
+    --accent: #8b5cf6;
+    --accent-bg: rgba(139, 92, 246, 0.2);
+    --accent-border: rgb(139 92 246 / 0.55);
+    --social-bg: rgba(17, 24, 39, 0.72);
     --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+      rgba(0, 0, 0, 0.5) 0 10px 15px -3px, rgba(0, 0, 0, 0.35) 0 4px 6px -2px;
   }
 
   #social .button-icon {
@@ -58,6 +62,11 @@
 
 body {
   margin: 0;
+  min-height: 100svh;
+  padding: var(--page-padding);
+  padding-bottom: 0;
+  box-sizing: border-box;
+  background: var(--bg);
 }
 
 html {
@@ -66,10 +75,9 @@ html {
 }
 
 #root {
-  /*width: 1126px;*/
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
+  width: 100%;
+  margin: 0;
+  text-align: left;
   min-height: 100svh;
   display: flex;
   flex-direction: column;

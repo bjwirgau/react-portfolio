@@ -1,0 +1,187 @@
+.project {
+  --project-color: var(--section-color, var(--accent));
+
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid
+    color-mix(in srgb, var(--border) 72%, var(--project-color) 28%);
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--bg) 90%, var(--project-color) 10%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.035);
+}
+
+.project--featured {
+  border-color: color-mix(
+    in srgb,
+    var(--project-color) 52%,
+    var(--border) 48%
+  );
+  background:
+    linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--project-color) 13%, var(--bg) 87%),
+      color-mix(in srgb, var(--bg) 94%, var(--project-color) 6%)
+    );
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.045),
+    0 1rem 2.75rem
+      color-mix(in srgb, var(--project-color) 10%, transparent);
+}
+
+.project--featured::before {
+  position: absolute;
+  top: 1.25rem;
+  bottom: 1.25rem;
+  left: 0;
+  width: 0.2rem;
+  border-radius: 0 1rem 1rem 0;
+  background: var(--project-color);
+  content: '';
+}
+
+.project__header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.project__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.project .project__title {
+  margin: 0;
+  color: var(--text-h);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.project__badge {
+  padding: 0.22rem 0.48rem;
+  border: 1px solid
+    color-mix(in srgb, var(--project-color) 48%, transparent);
+  border-radius: 999px;
+  color: color-mix(in srgb, var(--project-color) 72%, var(--text-h) 28%);
+  background: color-mix(in srgb, var(--project-color) 12%, transparent);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.project__dates {
+  flex: 0 0 auto;
+  color: color-mix(in srgb, var(--text) 64%, transparent);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.project__technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project__technologies li {
+  padding: 0.25rem 0.55rem;
+  border: 1px solid
+    color-mix(in srgb, var(--project-color) 38%, transparent);
+  border-radius: 999px;
+  color: color-mix(in srgb, var(--project-color) 68%, var(--text) 32%);
+  background: color-mix(in srgb, var(--project-color) 10%, transparent);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.project__content {
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.08);
+  color: color-mix(in srgb, var(--text) 78%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.project__content ul {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.project__content li::marker {
+  color: var(--project-color);
+}
+
+.project__github-link {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid
+    color-mix(in srgb, var(--project-color) 46%, var(--border) 54%);
+  border-radius: 50%;
+  color: color-mix(in srgb, var(--project-color) 66%, var(--text-h) 34%);
+  background: color-mix(in srgb, var(--project-color) 8%, transparent);
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    color 160ms ease,
+    translate 160ms ease;
+}
+
+.project__github-link:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--project-color) 72%,
+    var(--text-h) 28%
+  );
+  color: var(--text-h);
+  background: color-mix(in srgb, var(--project-color) 16%, transparent);
+  translate: 0 -0.1rem;
+}
+
+.project__github-link:focus-visible {
+  outline: 0.2rem solid
+    color-mix(in srgb, var(--project-color) 42%, transparent);
+  outline-offset: 0.2rem;
+}
+
+.project__github-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 640px) {
+  .project__header {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .project__dates {
+    text-align: left;
+  }
+}
