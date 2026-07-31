@@ -5,7 +5,6 @@ function Project({
   technologies = [],
   startDate,
   endDate,
-  featured = false,
   githubUrl,
   children,
 }) {
@@ -16,7 +15,6 @@ function Project({
       <header className="project__header">
         <div className="project__heading">
           <h3 className="project__title">{title}</h3>
-          {featured && <span className="project__badge">Key project</span>}
           {githubUrl && (
             <a
               className="project__github-link"
